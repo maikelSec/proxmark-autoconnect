@@ -43,7 +43,7 @@ Subnet detection reads your `ifconfig` output and keeps only RFC1918 ranges. If 
 
 - `bash` (uses `/dev/tcp` and herestrings)
 - `proxmark3` client on `PATH` ([Iceman fork](https://github.com/RfidResearchGroup/proxmark3))
-- [BridgePRO](https://apps.apple.com/app/bridgepro/id1436476557) if you're bridging PM3 BT or PM5 BLE from an iOS device
+- [BridgePRO](https://apps.apple.com/app/bridgepro/id1436476557) if you're bridging PM3 BT or PM5 BLE from an android device
 - `ifconfig` (optional, for subnet auto-detection)
 
 ## Notes
