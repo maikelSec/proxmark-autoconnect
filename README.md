@@ -51,7 +51,7 @@ Subnet detection reads your `ifconfig` output and keeps only RFC1918 ranges. If 
 - A full /24 sweep finishes in ~4 seconds thanks to the parallel probes.
 - The `exec` means the `proxmark3` client replaces the shell function in your current shell, so Ctrl-C and `exit` behave exactly as if you'd run the client directly.
 - Only scans RFC1918 ranges — no outbound noise, no surprises.
-- Tested on macOS and Linux.
+- Tested on android.
 
 ## License
 
